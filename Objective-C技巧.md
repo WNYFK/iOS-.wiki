@@ -1,0 +1,1 @@
+打印所有方法：[self performSelector:@selector(_methodDescription)]
